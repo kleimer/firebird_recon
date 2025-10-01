@@ -1,4 +1,3 @@
-
 C:\data\database\ncore-bank.fdb
 C:\data\db\ncore-bank.fdb
 C:\data\ncore-bank.fdb
